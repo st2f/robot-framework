@@ -1,0 +1,6 @@
+*** Variables ***
+${SAUCE_URL}        https://www.saucedemo.com/
+${SAUCE_USERNAME}   standard_user
+${SAUCE_PASSWORD}   secret_sauce
+
+${REQRES_URL}       https://reqres.in/api
